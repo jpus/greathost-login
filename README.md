@@ -1,13 +1,13 @@
 # GreatHost 自动续期状态
 
-🎉 **GreatHost 续期成功**
+🈵 **GreatHost 已达上限**
 
 📛 服务器名称: haoshi0216
 🆔 ID: `63b3c2f1-5456-40ae-8f58-94bbd4d24b61`
-⏰ 增加时间: 104 ➔ 116h
+⏰ 剩余时间: 108h
 🚀 服务器状态: 🟢 Running
-💡 提示: Servidor gratuito renovado correctamente
-🌐 落地 IP: `20.169.102.216`
-📅 时间: 2026/12/31 05:57:49
+💡 提示: No puedes renovar más de 5 días acumulados
+🌐 落地 IP: `74.249.78.46`
+📅 时间: 2026/12/31 13:53:43
 
-> 最近更新: 2026/12/31 05:57:49
+> 最近更新: 2026/12/31 13:53:43
